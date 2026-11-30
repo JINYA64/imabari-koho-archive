@@ -1903,7 +1903,14 @@
       "plain_title": "高校生のやりたいを形に「いまここ青春祭」",
       "_model_used": "gemini-3.5-flash-lite",
       "_prompt_version": 3
+    },
+    "H_0WTmLRvWI": {
+      "category": "観光・魅力発信",
+      "summary": "東京・渋谷で今治まつりを開催し、トークショーなどを通じて地域の魅力を広く発信するとともに、地域の特産品を扱う商社の活動を展開して都市圏での交流人口拡大を図っています。",
+      "plain_title": "東京渋谷で開催した今治まつりの魅力PRと地域特産品発信",
+      "_model_used": "gemini-3.5-flash-lite",
+      "_prompt_version": 3
     }
   },
-  "updated_at": "2026-11-23T01:19:06Z"
+  "updated_at": "2026-11-30T02:22:00Z"
 }
