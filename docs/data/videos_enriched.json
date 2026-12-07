@@ -1910,7 +1910,14 @@
       "plain_title": "東京渋谷で開催した今治まつりの魅力PRと地域特産品発信",
       "_model_used": "gemini-3.5-flash-lite",
       "_prompt_version": 3
+    },
+    "ugwtyN00G1k": {
+      "category": "観光・魅力発信",
+      "summary": "国内外から多数の参加者を迎えて瀬戸内の絶景を巡る大規模なサイクリング大会を開催し、サイクリストの聖地としての魅力を国内外へ発信するとともに、サイクルシティ今治の実現に向けた取り組みを進めています。",
+      "plain_title": "サイクリングしまなみ2026と魅力発信",
+      "_model_used": "gemini-3.5-flash-lite",
+      "_prompt_version": 3
     }
   },
-  "updated_at": "2026-11-30T02:22:00Z"
+  "updated_at": "2026-12-07T02:11:53Z"
 }
