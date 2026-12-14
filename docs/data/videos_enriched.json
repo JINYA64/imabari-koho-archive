@@ -1917,7 +1917,14 @@
       "plain_title": "サイクリングしまなみ2026と魅力発信",
       "_model_used": "gemini-3.5-flash-lite",
       "_prompt_version": 3
+    },
+    "U75r3FhMngs": {
+      "category": "産業・経済",
+      "summary": "ロボット未来共創都市の本格始動に伴い、子どもたちを対象としたキッズプログラミングコンテストとロボコン大会を開催し、豊かな発想力やものづくりへの関心を育む人材育成に取り組んでいます。",
+      "plain_title": "キッズプログラミング＆ロボコン大会",
+      "_model_used": "gemini-3.5-flash-lite",
+      "_prompt_version": 3
     }
   },
-  "updated_at": "2026-12-07T02:11:53Z"
+  "updated_at": "2026-12-14T09:17:48Z"
 }
