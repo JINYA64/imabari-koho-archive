@@ -1924,7 +1924,14 @@
       "plain_title": "キッズプログラミング＆ロボコン大会",
       "_model_used": "gemini-3.5-flash-lite",
       "_prompt_version": 3
+    },
+    "FqOsZAaYzkA": {
+      "category": "防災・インフラ",
+      "summary": "子ども目線の映像とビッグデータを活用して通学路の危険個所を見える化するヒヤリハット体験マップを公開し、地域全体で児童の安全を守る交通安全対策を推進しています。",
+      "plain_title": "ビッグデータで守る通学路の安全対策",
+      "_model_used": "gemini-3.5-flash-lite",
+      "_prompt_version": 3
     }
   },
-  "updated_at": "2026-12-14T09:17:48Z"
+  "updated_at": "2026-12-21T00:04:38Z"
 }
